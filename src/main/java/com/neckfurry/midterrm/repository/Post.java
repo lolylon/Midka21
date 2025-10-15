@@ -4,7 +4,8 @@ package com.neckfurry.midterrm.repository;
 import jakarta.persistence.*;
 import lombok.*;
 
-@Entity(name = "posts")
+@Entity
+@Table(name = "posts")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -21,7 +22,7 @@ public class Post {
 
     @ManyToOne(optional = false)
 
-    @JoinColumn(name = "userId")
+    @JoinColumn(name = "user_id")
     @ToString.Exclude
     @EqualsAndHashCode.Exclude
     private User user;
