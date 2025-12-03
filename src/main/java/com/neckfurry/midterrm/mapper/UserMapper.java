@@ -10,9 +10,9 @@ import java.util.List;
 
 @Mapper(componentModel = ("spring"))
 public interface UserMapper {
-    UserDTO toDTO(User user);
+    UserDTO toDto(User user);
 
     User toEntity(UserDTO userDTO);
 
-    List<UserDTO> toDTOList(List<User> users);
+    List<UserDTO> toDtoList(List<User> users);
 }
